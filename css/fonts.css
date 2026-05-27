@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap");
+
+@font-face {
+    font-family: "Architects Daughter";
+    src: url("../fonts/ArchitectsDaughter-Regular.ttf");
+}
+
+h1 {
+    font-family: "Comic Sans MS", cursive;
+}
+
+.mono {
+    font-family: "Courier New", Courier, monospace;
+}
+
+/* the first font listed is preferred, the second 
+is less-specific but a fallback, and the third is basic */
+p {
+    font-family: "Times New Roman", Times, serif;
+    /*sizes*/
+    font-size: 16px; /*default size for most browsers*/
+    font-size: 18px; /*slightly larger*/
+    font-size: 12px; /*slightly smaller*/
+    font-size: 1em; /* equal to 100% of the default size */
+    font-size: 1.5em; /* equal to 150% of default */
+    font-size: 0.5em; /* 50% of default */
+
+    /*
+    px is a fixed size
+    em is relative to the parent font size
+    */
+}
+
+p.font-styling {
+    font-weight: bold; /* could be normal, bold, lighter, or a number 100 to 900*/
+    font-style: italic;
+}
+
+.vkuhl {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 2em;
+}
+
+.marc {
+    font-family: "Architects Daughter";
+    font-weight: bold;
+    font-style: normal;
+    font-size: 2em;
+}

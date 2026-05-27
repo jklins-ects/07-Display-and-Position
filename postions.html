@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .box {
+                width: 300px;
+                background-color: pink;
+                padding: 5px;
+                border: 1px solid black;
+            }
+            #box1 {
+                position: relative;
+                top: 100px;
+                left: 200px;
+            }
+            body {
+                height: 3000px;
+            }
+            #box2 {
+                position: fixed;
+                bottom: 0;
+                z-index: 3;
+            }
+            #box3 {
+                background-color: purple;
+                color: white;
+                position: sticky;
+                top: 0;
+                z-index: 3;
+            }
+            #box4 {
+                position: absolute;
+                top: 2000px;
+                left: 100px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="box0" class="box">
+            <p>Note: static is the default position for all elements</p>
+            <p>
+                The browser just places the element in the normal document flow
+            </p>
+        </div>
+        <div id="box1" class="box">
+            <p>Position relative</p>
+            <p>
+                <strong>relative</strong> positions an element
+                <strong>based on where it would normally appear</strong>.
+            </p>
+            <p>You can then move it with top, bottom, left and right.</p>
+        </div>
+        <div id="box2" class="box">
+            <p>
+                <strong>fixed</strong> positions the element
+                <strong>relative to the browser window</strong>, not the rest of
+                the page
+            </p>
+        </div>
+        <div id="box3" class="box">
+            <p><strong>Sticky</strong> is a mix between relative and fixed</p>
+            <p>
+                The element behaves like relative until you scroll to a certain
+                point. Then it sticks.
+            </p>
+        </div>
+        <div id="box4" class="box">
+            <p>
+                <strong>absolute</strong> positions the elment relative to its
+                nearest positioned ancestor
+            </p>
+        </div>
+    </body>
+</html>
